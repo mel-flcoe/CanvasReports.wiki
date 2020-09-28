@@ -11,7 +11,7 @@ Please note that all the data files in this GitHub are empty as personal data wi
 * Download all the files and place them into this folder.
 * Download the CSV files from Canvas and your SIS and overwrite the empty files located here.
 
-##Data Files
+## Data Files
 ### grade_export.csv
 This file is export from Canvas. In your account or Sub-account, go to Settings / Reports and run the Grade Export report for your term. Once the report is created, download it and save it over the current file.
 ### mgp_grade_export.csv
